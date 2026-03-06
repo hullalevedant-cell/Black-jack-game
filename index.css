@@ -1,0 +1,55 @@
+body{
+  font-family: "Comic Relief", system-ui;
+  font-weight: 400;
+  font-style: normal;
+  background-image: url(background.jpg);
+}
+
+.comic-relief-bold {
+  font-family: "Comic Relief", system-ui;
+  font-weight: 700;
+  font-style: normal;
+}
+
+#main-head{
+    text-align: center;
+    font-size: 65px;
+    margin-top: 60px;
+    color: goldenrod;
+}
+
+#a{
+    font-size: 40px;
+    text-align: center;
+    color: white;
+    font-weight: bold
+}
+
+#msg{
+    font-style: italic;
+}
+
+#start-btn, #new-card{
+    display: block;
+    margin: 0 auto;
+    margin-top: 30px;
+    color: rgb(2, 163, 2);
+    background-color: gold;
+    height: 60px;
+    width: 250px;
+    font-size: 40px;
+    text-shadow: 1px;
+    border: solid gold 1px;
+    border-radius: 15px;
+    font-weight: bold;
+    font-family: "Comic Relief", system-ui;
+}
+
+#player-el{
+    text-align: center;
+    color: white;
+    font-size: 30px;
+}
+
+
+
